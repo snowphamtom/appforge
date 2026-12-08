@@ -1,0 +1,16 @@
+# Keeps npm dependencies patched. Written fresh from GitHub's documented dependabot.yml schema
+# (coil gather n=2, lane 2). Monthly, grouped, max 2 open PRs; security updates still arrive on their own.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    open-pull-requests-limit: 2
+    groups:
+      npm-minor-patch:
+        update-types:
+          - "minor"
+          - "patch"
+    commit-message:
+      prefix: "deps"
