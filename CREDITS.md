@@ -5,3 +5,4 @@ Outside sources and tools used in this repo, with license and commit.
 - `package-lock.json` security refresh (2026-12-08): vulnerable transitive packages found with https://github.com/google/osv-scanner (Apache-2.0) v2.7.1, commit 287ee96f01a6d7c13ae69960495e200257541a9a; fixed with `npm audit fix` (no `--force`, `package.json` unchanged). No code copied.
 - `.github/dependabot.yml` (npm) — written fresh from GitHub's documented schema; pattern as in https://github.com/dependabot/dependabot-core (MIT), commit fa4269e73b825f77578f742635423b4f2ad9ea72.
 - History secret scan with https://github.com/gitleaks/gitleaks (MIT) v8.30.1, commit 5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c, redacted output.
+- `AGENTS.md` (2026-12-08): layout follows the AGENTS.md convention, https://github.com/agentsmd/agents.md (MIT), commit d001185d792eb6402a58e4cbef1c228b309ec25d. Content written fresh from this repo's own package.json/README and verified commands; no text copied.
